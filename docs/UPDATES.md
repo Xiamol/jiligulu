@@ -1,10 +1,10 @@
 # 应用更新
 
-当前正式版本为 **1.4.0 / versionCode 107**，GitHub 标签为 `v1.4.0`。
+当前正式版本为 **1.4.1 / versionCode 108**，GitHub 标签为 `v1.4.1`。
 
-[下载正式安装包](https://github.com/Xiamol/jiligulu/releases/download/v1.4.0/jiligulu-1.4.0-release.apk) · [更新说明](RELEASE_1_4_0.md)
+[下载正式安装包](https://github.com/Xiamol/jiligulu/releases/download/v1.4.1/jiligulu-1.4.1-release.apk) · [更新说明](RELEASE_1_4_1.md)
 
-从其他主页面回到统计页，会自动显示今天的收支。饼图会重新展开一次，柱状图不重播。在「小窝 → 秘密基地 → 游乐场」里，还可以打开「浮光漫游」漫步、垂钓、放烟火。
+好友主页可以设置、修改或清除只有自己看得见的备注；长按「消息」列表里的好友会话，可以置顶或取消置顶。备注和置顶只留在本机当前账号，不同步给朋友，也不进入备份。
 
 在「设置 → 关于 → 检查更新」查看新版。开启自动检查后，冷启动或从后台返回时会检查；内部页面切换不反复请求。失败保留上次成功检查时间，不会把失败当成已检查成功。
 
@@ -15,7 +15,7 @@
 ## 维护约定
 
 - `versionName`、Release标签、APK文件名、手册和公告统一使用正式版本号；内部预览轮次不作为正式版本发布。
-- `versionCode` 高于此前已交付的预览版，保留原包名和签名。当前安装包为 `jiligulu-1.4.0-release.apk`，校验值见[SHA256SUMS.txt](https://github.com/Xiamol/jiligulu/releases/download/v1.4.0/SHA256SUMS.txt)。
+- `versionCode` 高于此前已交付的预览版，保留原包名和签名。当前安装包为 `jiligulu-1.4.1-release.apk`，校验值见[SHA256SUMS.txt](https://github.com/Xiamol/jiligulu/releases/download/v1.4.1/SHA256SUMS.txt)。
 - 发布前核验版本、签名、包内容及已确认预览的覆盖升级；验证与用户验收分别记录，不用测试数量替代实际体验。
 - 公开仓库保留历史源码；当前应用主体和电脑服务不整体公开。更新只提交经过检查的公开文档与必要资源，不上传运行数据、API Key、账号、付款资料、私钥、后台配置或本机验收材料。
 - AI、账号、好友及生活圈在线能力还取决于所选服务和网络；发布安装包不代表这些服务永久在线。个人AI配置继续保留。

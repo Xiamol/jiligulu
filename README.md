@@ -2,13 +2,13 @@
 
 一只会陪你记账、收好回忆的糯云团。聊天记一笔，夹一张生活照片，再去阿噜的小窝坐坐。
 
-**1.4.0 · Android 8.0 及以上**
+**1.4.1 · Android 8.0 及以上**
 
-[下载安装](https://github.com/Xiamol/jiligulu/releases/tag/v1.4.0) · [本次更新](docs/RELEASE_1_4_0.md) · [反馈与建议](https://github.com/Xiamol/jiligulu/issues)
+[下载安装](https://github.com/Xiamol/jiligulu/releases/tag/v1.4.1) · [本次更新](docs/RELEASE_1_4_1.md) · [反馈与建议](https://github.com/Xiamol/jiligulu/issues)
 
 ## 这次更新
 
-看完前几天的收支，切去记一笔，再回到「统计」，看到的就是今天。饼图会重新展开，柱状图留在原位，不再跟着播放入场动画。
+好友主页可以设置、修改或清除只有自己看得见的备注；长按「消息」列表里的好友会话，可以置顶或取消置顶。备注和置顶只留在本机当前账号，不同步给朋友，也不进入备份。
 
 从「小窝 → 秘密基地 → 游乐场」打开 **浮光漫游**。跟着白猫穿过林间，在湖边垂钓，或等到天黑，在屋顶上方放一场烟火。
 
